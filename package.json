@@ -1,0 +1,28 @@
+{
+  "name": "my-app-backend",
+  "version": "1.0.0",
+  "description": "Production-ready Express + MySQL backend",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon",
+    "build": "tsc",
+    "start": "node -r dotenv/config dist/server.js",
+    "start:dev": "tsx --env-file=.env src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.10.6",
+    "@types/express": "^4.17.21"
+  }
+}
